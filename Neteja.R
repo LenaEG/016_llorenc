@@ -1,3 +1,3 @@
 ######### Aqui la neteja de dades
 
-#primer hem de pujar el documen
+#primer hem de pujar el document
